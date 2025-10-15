@@ -1,0 +1,26 @@
+const mongoose = require('mongoose');
+
+const subCategorySchema = new mongoose.Schema({
+  categoryId: {
+    type: String,
+    required: true,
+  
+  },
+  categoryname: {
+    type: String,
+    required: true,
+    
+  },
+  image: {
+    type: String,
+    required: true
+  },
+   subcategoryname: {
+    type: String,
+    required: true,
+    
+  },
+ 
+}, { timestamps: true });
+
+module.exports = mongoose.model('SubCategory', subCategorySchema);
